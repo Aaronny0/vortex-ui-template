@@ -1,0 +1,117 @@
+/* Feuille « Filtrer » (mobile). Aucune couleur en dur : tout passe par les tokens du thème. */
+.trigger {
+  position: relative;
+  flex: none;
+  gap: 8px;
+}
+.trigger svg {
+  color: var(--primary);
+}
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: var(--primary);
+  color: var(--primary-foreground);
+  font-size: 12px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+.content {
+  display: flex;
+  flex-direction: column;
+  max-height: min(88dvh, 640px);
+  border-radius: 16px 16px 0 0;
+  background: var(--card);
+}
+.content[data-state="open"] {
+  animation: filter-sheet-up 220ms ease-out;
+}
+.content[data-state="closed"] {
+  animation: filter-sheet-down 160ms ease-in;
+}
+@keyframes filter-sheet-up {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+@keyframes filter-sheet-down {
+  from { transform: translateY(0); }
+  to { transform: translateY(100%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .content[data-state="open"],
+  .content[data-state="closed"] {
+    animation: none;
+  }
+}
+.handle {
+  flex: none;
+  width: 36px;
+  height: 4px;
+  margin: 8px auto 0;
+  border-radius: 999px;
+  background: var(--border);
+}
+.header {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 8px 64px 12px 20px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+.body {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 16px 20px;
+}
+.footer {
+  flex: none;
+  display: flex;
+  gap: 8px;
+  padding: 12px 20px calc(12px + env(safe-area-inset-bottom, 0px));
+  border-top: 1px solid var(--border);
+  background: var(--card);
+}
+.reset {
+  flex: 1 1 0;
+}
+.apply {
+  flex: 2 1 0;
+}
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+.sectionLabel {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted-foreground);
+}
+.choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.sort {
+  display: flex;
+  gap: 8px;
+}
+.sort > button:last-child {
+  flex: none;
+}

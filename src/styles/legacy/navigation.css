@@ -1,0 +1,71 @@
+/* Compatibility for screens not yet migrated. Preserve order until their migration. */
+
+@media (max-width: 1024px)  {
+.button,
+.icon-button,
+.text-button,
+.tabs a,
+.tabs button,
+.table-footer button {
+    min-height: 44px;
+  }
+  .icon-button,
+.table-footer button {
+    min-width: 44px;
+  }
+
+  input:not([type="checkbox"]):not([type="radio"]),
+select,
+textarea {
+    font-size: 16px !important;
+    min-height: 44px;
+  }
+  input[type="checkbox"],
+input[type="radio"] {
+    width: 20px;
+    height: 20px;
+    min-height: 20px;
+  }
+  .check-field {
+    min-height: 44px;
+  }
+  .table-toolbar {
+    flex-wrap: wrap;
+    min-width: 0;
+  }
+}
+@media (max-width: 480px)  {
+
+  .table-footer {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .form-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.mobile-table-sort {
+  display: none;
+}
+@media (max-width: 760px)  {
+.mobile-table-sort {
+    display: flex;
+    align-items: flex-end;
+    gap: 8px;
+    padding: 0 12px 12px;
+  }
+  .mobile-table-sort .field {
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+  }
+  .mobile-table-sort select {
+    width: 100%;
+    min-width: 0;
+  }
+  .mobile-table-sort .button {
+    padding-inline: 10px;
+    white-space: normal;
+  }
+}

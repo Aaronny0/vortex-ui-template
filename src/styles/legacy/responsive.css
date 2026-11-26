@@ -1,0 +1,145 @@
+/* Compatibility for screens not yet migrated. Preserve order until their migration. */
+@media (max-width: 1200px)  {
+.panel-heading {
+    padding: 18px 18px 12px;
+  }
+
+  .auth-story {
+    padding: 40px;
+  }
+  .auth-main {
+    padding: 40px;
+  }
+  .auth-story h1 {
+    letter-spacing: -2px;
+  }
+}
+@media (max-width: 1000px)  {
+.brand {
+    font-size: 26px;
+    margin-left: 8px;
+  }
+
+  .chart-area {
+    height: 260px;
+  }
+
+  .auth-story h1 {
+    font-size: 42px;
+  }
+  .auth-story {
+    padding: 32px;
+  }
+  .auth-main {
+    padding: 30px;
+  }
+  .auth-form h2 {
+    font-size: 25px;
+  }
+  .table-toolbar {
+    padding: 13px;
+  }
+}
+@media (max-width: 760px)  {
+  .eyebrow {
+    font-size: 12px;
+    letter-spacing: 1.4px;
+  }
+
+  .panel-heading h2 {
+    font-size: 13px;
+  }
+  .chart-area {
+    height: 225px;
+    padding-right: 12px;
+  }
+
+  .table-toolbar {
+    gap: 10px;
+    padding: 13px;
+  }
+  .search-input {
+    flex: 1;
+  }
+  .search-input input {
+    width: 100%;
+  }
+  th {
+    padding: 12px;
+    font-size: 12px;
+  }
+  td {
+    padding: 13px;
+    font-size: 12px;
+  }
+  .table-scroll table {
+    min-width: 550px;
+  }
+  .table-scroll:after {
+    content: "↔ Faites défiler pour voir toutes les colonnes";
+    display: block;
+    padding: 9px 13px;
+    font-size: 12px;
+    color: var(--muted-foreground);
+  }
+  .table-footer {
+    font-size: 12px;
+    padding: 8px 12px;
+  }
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+  .impact-summary {
+    padding: 15px;
+    gap: 16px;
+  }
+  .impact-summary strong {
+    font-size: 17px;
+  }
+  .review-list > div {
+    font-size: 12px;
+  }
+
+  .auth-layout {
+    display: block;
+  }
+  .auth-story {
+    display: none;
+  }
+  .auth-main {
+    padding: 40px 25px;
+    min-height: 100dvh;
+  }
+  .auth-mobile-brand {
+    display: block;
+    color: var(--muted-foreground);
+    font-size: 30px;
+    font-weight: 750;
+    letter-spacing: -1px;
+    margin-bottom: 45px;
+  }
+  .auth-form h2 {
+    font-size: 29px;
+  }
+  .auth-form .form-grid {
+    grid-template-columns: 1fr;
+  }
+  .auth-form .steps {
+    gap: 4px;
+  }
+  .steps span {
+    font-size: 12px;
+    padding: 9px 3px;
+  }
+  .skeleton-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .connection-error {
+    padding: 30px 0;
+  }
+  .tabs a,
+.tabs button {
+    font-size: 12px;
+    padding: 9px 12px;
+  }
+}

@@ -1,0 +1,18 @@
+/* Legacy rules precede utility classes so migrated components own their styles. */
+@layer theme, base, legacy, components, utilities;
+@import "tailwindcss" source("../");
+@import "tw-animate-css";
+@import "../styles/tokens.css";
+@import "../styles/base.css" layer(base);
+@import "../styles/legacy/controls.css" layer(legacy);
+@import "../styles/legacy/data.css" layer(legacy);
+@import "../styles/legacy/forms.css" layer(legacy);
+@import "../styles/legacy/auth.css" layer(legacy);
+@import "../styles/legacy/responsive.css" layer(legacy);
+@import "../styles/legacy/refinements.css" layer(legacy);
+@import "../styles/legacy/navigation.css" layer(legacy);
+@import "../styles/print.css";
+
+@import "../styles/product.css";
+
+@import "../styles/claude-product.css";

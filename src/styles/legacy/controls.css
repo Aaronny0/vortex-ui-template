@@ -1,0 +1,150 @@
+/* Compatibility for screens not yet migrated. Preserve order until their migration. */
+.money {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 12px 17px;
+  min-height: 43px;
+  border-radius: 9px;
+  border: 1px solid transparent;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.35;
+  white-space: nowrap;
+}
+.button.primary {
+  background: var(--primary);
+  color: white;
+  box-shadow: 0 3px 6px #7763df17;
+}
+.button.primary:hover {
+  background: var(--primary-hover);
+}
+.button.secondary {
+  background: white;
+  border-color: light-dark(#e6e5ef, var(--border));
+  color: var(--muted-foreground);
+}
+.button.secondary:hover {
+  background: light-dark(#f8f7ff, var(--muted));
+}
+.button.full {
+  width: 100%;
+}
+.text-button {
+  border: 0;
+  background: none;
+  color: var(--primary);
+  font-size: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 0;
+  font-weight: 600;
+}
+.icon-button {
+  width: 34px;
+  height: 34px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  background: transparent;
+  border-radius: 7px;
+  color: var(--muted-foreground);
+}
+.icon-button:hover {
+  background: light-dark(#efedf9, var(--muted));
+}
+.eyebrow {
+  font-size: 12px;
+  letter-spacing: 1.8px;
+  font-weight: 700;
+  color: var(--muted-foreground);
+  margin-bottom: 12px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 30px;
+  font-weight: 750;
+  letter-spacing: -1.2px;
+  margin: 0 13px 32px;
+}
+.brand-mark {
+  width: 37px;
+  height: 39px;
+  background: var(--brand);
+  border-radius: 11px;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  position: relative;
+  font-style: italic;
+}
+.brand-mark > span {
+  position: absolute;
+  font-style: normal;
+  font-size: 15px;
+  right: 2px;
+  top: 1px;
+}
+.brand-sub {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: var(--muted-foreground);
+  font-weight: 600;
+  margin-top: 1px;
+}
+.violet {
+  background: light-dark(#f1edff, var(--muted));
+  color: var(--primary);
+}
+.blue {
+  background: light-dark(#edf3ff, var(--info-background));
+  color: light-dark(#1d4ed8, var(--info));
+}
+.green {
+  background: light-dark(#eaf8f2, var(--success-background));
+  color: var(--success);
+}
+.amber {
+  background: light-dark(#fff6e7, var(--warning-background));
+  color: var(--warning);
+}
+.panel {
+  background: var(--card);
+  border: 1px solid light-dark(#eceaf3, var(--border));
+  border-radius: 12px;
+  min-width: 0;
+  overflow: hidden;
+}
+.panel-heading {
+  padding: 22px 23px 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+.panel-heading h2 {
+  font-size: 14px;
+}
+.panel-heading p {
+  font-size: 12px;
+  margin: 0;
+  color: var(--muted-foreground);
+}
+.chart-area {
+  height: 234px;
+  padding: 0 20px 12px 0;
+  min-width: 0;
+}

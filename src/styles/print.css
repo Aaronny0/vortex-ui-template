@@ -1,0 +1,66 @@
+@media print  {
+@page  {
+    size: A4;
+    margin: 0;
+  }
+  body {
+    background: white;
+  }
+}
+@media print  {
+html,
+body {
+    background: #fff !important;
+  }
+}
+@media print {
+  body:has([data-receipt-dialog]) * {
+    visibility: hidden;
+  }
+
+  body:has([data-receipt-dialog]) [data-receipt-dialog],
+  body:has([data-receipt-dialog]) [data-receipt-dialog] * {
+    visibility: visible;
+  }
+
+  body:has([data-receipt-dialog]) > :not([data-receipt-dialog]):not(:has([data-receipt-dialog])) {
+    display: none !important;
+  }
+
+  [data-receipt-dialog] {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    max-width: none !important;
+    max-height: none !important;
+    transform: none !important;
+    --tw-translate-x: 0 !important;
+    --tw-translate-y: 0 !important;
+    translate: none !important;
+    scale: none !important;
+    animation: none !important;
+    margin: 0 !important;
+    overflow: visible !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+  }
+
+  /* D27 : le corps du dialogue défile à l'écran ; à l'impression le reçu s'affiche en entier. */
+  [data-receipt-dialog] [data-dialog-body] {
+    overflow: visible !important;
+    max-height: none !important;
+    padding: 0 !important;
+  }
+
+  [data-receipt-dialog] > button,
+  [data-receipt-dialog] [data-radix-dialog-close] {
+    display: none !important;
+  }
+
+  /* Facture A4 (D34) : pleine largeur de page, couleurs du modèle conservées. */
+  [data-receipt] {
+    max-width: none !important;
+    margin: 0 !important;
+  }
+}
